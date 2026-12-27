@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css?v=4">
-  <link rel="stylesheet" href="/css/novedades.css?v=1">
+  <link rel="stylesheet" href="/css/novedades.css?v=2">
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -71,6 +71,7 @@
       <p>Qué cambió, en simple. Y quién ayudó a construirlo.</p>
       <div class="hero-ctas">
         <a class="btn btn-dark" href="#versiones">Ver las versiones <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#tu-fork">Traerlas a mi fork</a>
         <a class="btn btn-ghost" href="#gracias">Agradecimientos</a>
       </div>
     </div>
@@ -337,6 +338,60 @@
     <p class="antes">¿Buscas algo anterior? Está en el <a href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md" target="_blank" rel="noopener">historial completo en GitHub ↗</a></p>
   </section>
 
+  <section class="fork" id="tu-fork">
+    <div class="wrap">
+      <div class="fork-copy">
+        <h2 class="section-title">¿Tienes tu propia versión? <span class="serif accent">Pídeselo a tu agente.</span></h2>
+        <p>Copia este mensaje y pégalo en Claude Code, Codex o el agente que uses, dentro de la carpeta de tu proyecto.</p>
+        <p>Trae lo nuevo y conserva lo tuyo.</p>
+        <p class="fork-nota">¿No cambiaste el código? No lo necesitas: <a href="https://github.com/kevinrivm/vocero-crm#actualizar" target="_blank" rel="noopener">actualiza así ↗</a></p>
+      </div>
+      <div class="agente">
+        <div class="agente-top"><span class="agente-dot" aria-hidden="true"></span>Tu agente<span class="agente-dir mono">~/mi-vocero</span></div>
+        <div class="agente-body">
+          <pre class="agente-msg" id="promptFork" tabindex="0" role="region" aria-label="Mensaje para tu agente">Quiero traer a mi versión de Vocero CRM los cambios de la última versión oficial, sin perder nada de lo que personalicé.
+
+Repositorio oficial: https://github.com/kevinrivm/vocero-crm
+
+1. Antes de tocar nada
+- Lee AGENTS.md y revisa el estado de git. Si tengo cambios sin commit, detente y avísame.
+- Averigua qué versión tengo (package.json) y cuál es la última oficial: la etiqueta vX.Y.Z más alta, sin las que dicen -rc. Trabaja con esa etiqueta, no con la rama main.
+- Compara mi código con la versión oficial de la que partí y haz una lista de lo que personalicé.
+- Lee en el CHANGELOG.md oficial todo lo que hay entre mi versión y la nueva.
+- Explícame en palabras sencillas qué gano, qué puede chocar con lo mío y qué tendría que hacer a mano. Espera mi visto bueno para seguir.
+
+2. Trae los cambios
+- Trabaja en una rama nueva. Mi rama principal no se toca.
+- Agrega el repositorio oficial como remoto «upstream», descarga sus etiquetas y fusiona la de la última versión.
+- Si mi repositorio no comparte historial con el oficial (lo copié o lo bajé en ZIP), no fuerces la fusión: saca la diferencia entre la etiqueta de mi versión y la nueva, y aplícala sobre mi código.
+- En cada conflicto conserva las dos partes: lo nuevo de Vocero y lo mío. No aceptes un archivo completo de un solo lado sin revisarlo. Si hay que elegir, pregúntame.
+- Si Vocero ya trae algo que yo había hecho por mi cuenta, dímelo y recomiéndame con cuál quedarme.
+
+3. Cuida la base de datos
+- No borres ni cambies migraciones que ya se aplicaron.
+- Si una migración mía y una oficial tienen el mismo número, renumera la que todavía no se aplica, también en drizzle/meta.
+- Ojo: Drizzle se salta sin avisar las migraciones cuya fecha («when» en drizzle/meta/_journal.json) es anterior a la última aplicada. Si tengo migraciones propias, revisa que las oficiales pendientes queden con fecha posterior y que de verdad se apliquen.
+- Pruébalas en una base vacía y en una copia con mi versión actual. Nunca en la base real.
+
+4. Comprueba que todo funcione
+- Corre pnpm install, pnpm typecheck, pnpm lint, pnpm test y pnpm build. Corrige lo que falle sin borrar ni saltarte pruebas.
+- Abre la app y revisa que lo que personalicé siga funcionando, además de lo nuevo.
+
+5. Entrégame el resultado
+- Dime qué se agregó, qué conflictos hubo y cómo los resolviste, y qué no pudiste probar.
+- Dime qué me toca hacer: variables nuevas, si también debo actualizar Nea, cómo respaldar la base antes de desplegar y cómo volver atrás.
+- No subas cambios, no fusiones a mi rama principal y no despliegues hasta que yo te lo pida. No muestres las llaves ni contraseñas de mi .env.</pre>
+          <p class="agente-re" aria-hidden="true"><i></i>Reviso tu versión y lo que personalizaste. No toco nada hasta que me digas.</p>
+        </div>
+        <div class="agente-bar">
+          <span aria-hidden="true">Pégalo en tu agente</span>
+          <button class="btn btn-light btn-sm" type="button" id="copiarPrompt">Copiar mensaje</button>
+          <span class="sr" role="status" id="copiarEstado"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="gracias" id="gracias">
     <div class="wrap">
       <h2 class="section-title">Vocero lo hacemos <span class="serif accent">entre todos.</span></h2>
@@ -425,5 +480,6 @@
   </footer>
 
   <script src="/js/main.js?v=2" defer></script>
+  <script src="/js/novedades.js?v=1" defer></script>
 </body>
 </html>
