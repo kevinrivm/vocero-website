@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novedades de Vocero — Qué hay de nuevo y quién lo hizo posible</title>
+  <meta name="description" content="Los últimos cambios de Vocero, el CRM de WhatsApp open source, explicados en simple. Y las personas que ayudan a construirlo.">
+  <link rel="canonical" href="https://vocerocrm.com/novedades/">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vocerocrm.com/novedades/">
+  <meta property="og:title" content="Novedades de Vocero — Qué hay de nuevo y quién lo hizo posible">
+  <meta property="og:description" content="Los últimos cambios de Vocero, el CRM de WhatsApp open source, explicados en simple. Y las personas que ayudan a construirlo.">
+  <meta property="og:image" content="https://vocerocrm.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css?v=4">
+  <link rel="stylesheet" href="/css/novedades.css?v=1">
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="/" aria-label="Vocero, inicio">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 5c2 8 5 14.5 7.8 14.7 2.3.2 3.7-4.1 4.7-8.2" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+          <path d="M16.5 11.5c.8-3 2-5.5 4-6.1" stroke="#00c6f5" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>vocero</span>
+      </a>
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="/#producto">Producto</a>
+        <a href="/#banderas">Banderas</a>
+        <a href="/#video">El video</a>
+        <a href="/#contribuir">Contribuir</a>
+        <a href="/#cloud">Cloud</a>
+        <a href="/novedades/" aria-current="page">Novedades</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="gh-pill" href="https://github.com/kevinrivm/vocero-crm" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span class="gh-count" id="ghStarsNav">★ —</span>
+        </a>
+        <a class="btn btn-dark btn-sm" href="/#contribuir">Despliega el tuyo <span class="arr">→</span></a>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/#producto">Producto</a>
+      <a href="/#banderas">Banderas</a>
+      <a href="/#video">El video</a>
+      <a href="/#contribuir">Contribuir</a>
+      <a href="/#cloud">Cloud</a>
+      <a href="/novedades/" aria-current="page">Novedades</a>
+      <a href="https://github.com/kevinrivm/vocero-crm" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+  <!-- Al publicar una versión: copia un <li class="ver"> arriba de la lista. -->
+  <section class="nov-hero">
+    <div class="wrap">
+      <h1>Lo nuevo <span class="serif accent">de Vocero.</span></h1>
+      <p>Qué cambió, en simple. Y quién ayudó a construirlo.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-dark" href="#versiones">Ver las versiones <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#gracias">Agradecimientos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap dest" aria-label="Lo más destacado">
+    <a class="dest-card" href="#v2.16.0">
+      <div class="viz" aria-hidden="true"><span class="b in">Te pago el viernes 🙌</span><span class="day mono">VIERNES</span><span class="b out">¡Hola! ¿Te paso los datos para el pago?</span></div>
+      <h2>Retoma a quien dejó de contestar</h2>
+      <p>«Te pago el viernes». Y el viernes, la IA le escribe.</p>
+    </a>
+    <a class="dest-card" href="#v2.14.0">
+      <div class="viz" aria-hidden="true"><span class="link"><em>📱<small>Tu celular</small></em><u></u><em class="on">v<small>Vocero</small></em></span></div>
+      <h2>Conecta el número de tu celular</h2>
+      <p>Sigues usando la app WhatsApp Business. Vocero trabaja a su lado.</p>
+    </a>
+    <a class="dest-card" href="#v2.11.0">
+      <div class="viz" aria-hidden="true"><span class="w">Laura<i class="g">2 min</i></span><span class="w">Marcos<i class="a">8 min</i></span><span class="w">Sofía<i class="r">17 min</i></span></div>
+      <h2>Nadie se queda esperando</h2>
+      <p>Ves quién necesita a una persona y hace cuánto.</p>
+    </a>
+    <a class="dest-card" href="#v2.8.0">
+      <div class="viz" aria-hidden="true"><span class="b out">Agrega que abrimos los sábados</span><span class="b in">Listo. Ya lo probé ✓</span></div>
+      <h2>Configúralo platicando con Claude</h2>
+      <p>Le pides un cambio y lo prueba antes de que lo vea un cliente.</p>
+    </a>
+    <a class="dest-card" href="#v2.10.0">
+      <div class="viz" aria-hidden="true"><span class="b in rx">¿Me lo apartas?<s>❤️</s></span><span class="b out voz">▶<q></q>0:07</span></div>
+      <h2>Se siente como WhatsApp</h2>
+      <p>Reacciones, notas de voz, citas y chats fijados.</p>
+    </a>
+    <a class="dest-card" href="#v2.5.0">
+      <div class="viz" aria-hidden="true"><span class="sw"><i style="background:#7fd6b4"></i><i style="background:#1d2b3a"></i><i style="background:#0d5bff"></i><i style="background:#0a1b45"></i><i style="background:#efe6d5"></i><i style="background:#3b3b3f"></i><i style="background:#1b1740"></i><i style="background:#000"></i></span></div>
+      <h2>Ponlo a tu gusto</h2>
+      <p>8 temas, o el tuyo propio.</p>
+    </a>
+  </section>
+
+  <section class="wrap vers" id="versiones">
+    <h2 class="section-title">Versión <span class="serif accent">por versión.</span></h2>
+    <div class="mes">
+      <h3>Diciembre 2026</h3>
+      <ol>
+          <li class="ver" id="v2.18.0">
+            <div class="ver-meta"><span class="ver-num mono">2.18.0</span><time datetime="2026-12-22">22 dic</time></div>
+            <div class="ver-body">
+              <h4>El agente conoce tu sector</h4>
+              <ul><li>Eliges «Salud y estética» y el agente sigue sus reglas de cuidado: no diagnostica ni promete resultados.</li><li>Requiere Nea 2.1.0.</li></ul>
+              <div class="ver-foot"><a class="who" href="#gracias" title="@nicoloaiza" aria-label="Gracias a @nicoloaiza"><img src="https://avatars.githubusercontent.com/u/933411?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2180--2026-12-22" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.18.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.17.0">
+            <div class="ver-meta"><span class="ver-num mono">2.17.0</span><time datetime="2026-12-22">22 dic</time></div>
+            <div class="ver-body">
+              <h4>Tú decides quién configura</h4>
+              <ul><li>El propietario nombra administradores desde Ajustes → Equipo.</li><li>Los demás atienden la Bandeja, los contactos, los tratos y las citas, sin tocar la configuración.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2170--2026-12-22" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.17.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.16.0">
+            <div class="ver-meta"><span class="ver-num mono">2.16.0</span><time datetime="2026-12-22">22 dic</time></div>
+            <div class="ver-body">
+              <h4>La IA retoma sola la conversación</h4>
+              <ul><li>El cliente dice «te pago el viernes» y ese viernes le escribe.</li><li>Lo pruebas antes con una vista previa, sin escribirle a nadie.</li><li>Es opcional: viene apagado.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2160--2026-12-22" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.16.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.15.0">
+            <div class="ver-meta"><span class="ver-num mono">2.15.0</span><time datetime="2026-12-21">21 dic</time></div>
+            <div class="ver-body">
+              <h4>Vocero habla portugués</h4>
+              <ul><li>Interfaz en español y portugués de Brasil.</li><li>Un programa puede escribir primero con una plantilla aprobada.</li><li>Instagram con Meta directo muestra el nombre del contacto y lo que contestas desde la app.</li><li>Refuerzos de seguridad y base técnica al día.</li></ul>
+              <div class="ver-foot"><a class="who" href="#gracias" title="@adolfoaugustor" aria-label="Gracias a @adolfoaugustor"><img src="https://avatars.githubusercontent.com/u/7620611?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@cloudwaysvd-ops" aria-label="Gracias a @cloudwaysvd-ops"><img src="https://avatars.githubusercontent.com/u/344549246?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@Kireikairos" aria-label="Gracias a @Kireikairos"><img src="https://avatars.githubusercontent.com/u/63953478?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@Kublick" aria-label="Gracias a @Kublick"><img src="https://avatars.githubusercontent.com/u/39152022?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@yesid1010" aria-label="Gracias a @yesid1010"><img src="https://avatars.githubusercontent.com/u/26912440?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@OriginAppLab" aria-label="Gracias a @OriginAppLab"><img src="https://avatars.githubusercontent.com/u/342484252?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@baranmx" aria-label="Gracias a @baranmx"><img src="https://avatars.githubusercontent.com/u/107210723?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="who" href="#gracias" title="@david-caro-baharidev" aria-label="Gracias a @david-caro-baharidev"><img src="https://avatars.githubusercontent.com/u/268994285?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2150--2026-12-21" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.15.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.14.1">
+            <div class="ver-meta"><span class="ver-num mono">2.14.1</span><time datetime="2026-12-10">10 dic</time></div>
+            <div class="ver-body">
+              <h4>Mudar un número ya no lo deja mudo</h4>
+              <ul><li>Un número que venía de otra instalación vuelve a recibir mensajes al conectarlo.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2141--2026-12-10" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.14.1 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.14.0">
+            <div class="ver-meta"><span class="ver-num mono">2.14.0</span><time datetime="2026-12-10">10 dic</time></div>
+            <div class="ver-body">
+              <h4>Conecta el número de tu celular</h4>
+              <ul><li>Tu número sigue en la app WhatsApp Business y Vocero trabaja sobre él.</li><li>Lo que contestas desde el teléfono aparece en la Bandeja.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2140--2026-12-10" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.14.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.13.0">
+            <div class="ver-meta"><span class="ver-num mono">2.13.0</span><time datetime="2026-12-09">9 dic</time></div>
+            <div class="ver-body">
+              <h4>Conectar con Meta, sin tocar variables</h4>
+              <ul><li>La app de Meta se configura desde Ajustes.</li><li>Nueva forma de instalar: con el conector de Hostinger.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2130--2026-12-09" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.13.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.12.2">
+            <div class="ver-meta"><span class="ver-num mono">2.12.2</span><time datetime="2026-12-02">2 dic</time></div>
+            <div class="ver-body">
+              <h4>Más asistentes se pueden conectar</h4>
+              <ul><li>El MCP acepta apps como Muse, de Meta.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2122--2026-12-02" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.12.2 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+      </ol>
+    </div>
+    <div class="mes">
+      <h3>Noviembre 2026</h3>
+      <ol>
+          <li class="ver" id="v2.12.1">
+            <div class="ver-meta"><span class="ver-num mono">2.12.1</span><time datetime="2026-11-29">29 nov</time></div>
+            <div class="ver-body">
+              <h4>Arreglo en Ajustes → API</h4>
+              <ul><li>La página de las llaves vuelve a abrir.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2121--2026-11-29" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.12.1 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.12.0">
+            <div class="ver-meta"><span class="ver-num mono">2.12.0</span><time datetime="2026-11-24">24 nov</time></div>
+            <div class="ver-body">
+              <h4>Busca dentro de los mensajes</h4>
+              <ul><li>El buscador encuentra lo que se dijo en cada chat y te lleva a ese mensaje.</li><li>El cliente ve «escribiendo…» desde el inicio.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2120--2026-11-24" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.12.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.11.0">
+            <div class="ver-meta"><span class="ver-num mono">2.11.0</span><time datetime="2026-11-24">24 nov</time></div>
+            <div class="ver-body">
+              <h4>Nadie se queda esperando</h4>
+              <ul><li>La pestaña «Esperando» muestra quién necesita a una persona y hace cuánto.</li><li>La IA vuelve sola cuando el equipo deja de atender, después de las horas que elijas.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2110--2026-11-24" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.11.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.10.0">
+            <div class="ver-meta"><span class="ver-num mono">2.10.0</span><time datetime="2026-11-24">24 nov</time></div>
+            <div class="ver-body">
+              <h4>Reacciones, fotos y una sola respuesta</h4>
+              <ul><li>Las reacciones se ven y se mandan desde la Bandeja.</li><li>Entran todas las fotos, audios y archivos de Instagram, Messenger y TikTok.</li><li>Si el cliente escribe varios mensajes, el agente contesta una vez.</li><li>Los mensajes editados se ven como «Editado».</li></ul>
+              <div class="ver-foot"><a class="who" href="#gracias" title="@david-caro-baharidev" aria-label="Gracias a @david-caro-baharidev"><img src="https://avatars.githubusercontent.com/u/268994285?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#2100--2026-11-24" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.10.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.9.0">
+            <div class="ver-meta"><span class="ver-num mono">2.9.0</span><time datetime="2026-11-23">23 nov</time></div>
+            <div class="ver-body">
+              <h4>Fija tus chats importantes</h4>
+              <ul><li>Hasta 3 arriba de tu Bandeja, sin cambiar la de los demás.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#290--2026-11-23" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.9.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.8.0">
+            <div class="ver-meta"><span class="ver-num mono">2.8.0</span><time datetime="2026-11-23">23 nov</time></div>
+            <div class="ver-body">
+              <h4>Configura Vocero desde Claude</h4>
+              <ul><li>Conecta Claude y ajusta o prueba tu agente platicando. Es opcional.</li><li>Si una persona contesta, la IA se pausa y no le habla encima.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#280--2026-11-23" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.8.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+      </ol>
+    </div>
+    <div class="mes">
+      <h3>Octubre 2026</h3>
+      <ol>
+          <li class="ver" id="v2.7.0">
+            <div class="ver-meta"><span class="ver-num mono">2.7.0</span><time datetime="2026-10-29">29 oct</time></div>
+            <div class="ver-body">
+              <h4>Conectar con Meta en una ventana</h4>
+              <ul><li>Vinculas tu número con la ventana oficial, sin copiar credenciales.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#270--2026-10-29" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.7.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.6.1">
+            <div class="ver-meta"><span class="ver-num mono">2.6.1</span><time datetime="2026-10-29">29 oct</time></div>
+            <div class="ver-body">
+              <h4>Mantenimiento</h4>
+              <ul><li>Seguridad al día e instalación más estable.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#261--2026-10-29" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.6.1 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.6.0">
+            <div class="ver-meta"><span class="ver-num mono">2.6.0</span><time datetime="2026-10-29">29 oct</time></div>
+            <div class="ver-body">
+              <h4>Tus plantillas de Meta, en Vocero</h4>
+              <ul><li>Aparecen también las que creaste fuera de Vocero.</li><li>Funciona con la nueva Cuenta de mensajes de Meta.</li></ul>
+              <div class="ver-foot"><a class="who" href="#gracias" title="@david-caro-baharidev" aria-label="Gracias a @david-caro-baharidev"><img src="https://avatars.githubusercontent.com/u/268994285?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#260--2026-10-29" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.6.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.5.3">
+            <div class="ver-meta"><span class="ver-num mono">2.5.3</span><time datetime="2026-10-28">28 oct</time></div>
+            <div class="ver-body">
+              <h4>Actualización de seguridad</h4>
+              <ul><li>Cierra fallos importantes. Si tienes una versión anterior, actualiza.</li></ul>
+              <div class="ver-foot"><a class="who" href="#gracias" title="@d0zor" aria-label="Gracias a @d0zor"><img src="https://avatars.githubusercontent.com/u/99731617?s=48&amp;v=4" width="24" height="24" alt="" loading="lazy"></a><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#253--2026-10-28" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.5.3 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.5.2">
+            <div class="ver-meta"><span class="ver-num mono">2.5.2</span><time datetime="2026-10-27">27 oct</time></div>
+            <div class="ver-body">
+              <h4>Una Bandeja rápida</h4>
+              <ul><li>La lista abre al instante aunque tengas decenas de miles de mensajes.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#252--2026-10-27" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.5.2 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.5.1">
+            <div class="ver-meta"><span class="ver-num mono">2.5.1</span><time datetime="2026-10-25">25 oct</time></div>
+            <div class="ver-body">
+              <h4>Fondo del chat con dibujos</h4>
+              <ul><li>40 dibujos propios, al estilo de WhatsApp.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#251--2026-10-25" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.5.1 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.5.0">
+            <div class="ver-meta"><span class="ver-num mono">2.5.0</span><time datetime="2026-10-24">24 oct</time></div>
+            <div class="ver-body">
+              <h4>Un Vocero nuevo, a tu gusto</h4>
+              <ul><li>Diseño de tarjetas y 8 temas, o el tuyo propio.</li><li>Cada persona elige letra, tamaño y espacio.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#250--2026-10-24" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.5.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.4.0">
+            <div class="ver-meta"><span class="ver-num mono">2.4.0</span><time datetime="2026-10-23">23 oct</time></div>
+            <div class="ver-body">
+              <h4>Avisos aunque no estés mirando</h4>
+              <ul><li>Notificaciones en la computadora y aviso cuando se cae la conexión.</li><li>La historia del cliente, dentro de su chat.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#240--2026-10-23" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.4.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.3.0">
+            <div class="ver-meta"><span class="ver-num mono">2.3.0</span><time datetime="2026-10-23">23 oct</time></div>
+            <div class="ver-body">
+              <h4>Reenvía cualquier mensaje</h4>
+              <ul><li>En el celular, desliza un mensaje para citarlo.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#230--2026-10-23" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.3.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.2.0">
+            <div class="ver-meta"><span class="ver-num mono">2.2.0</span><time datetime="2026-10-23">23 oct</time></div>
+            <div class="ver-body">
+              <h4>Vocero en el celular</h4>
+              <ul><li>Se instala como app.</li><li>Respuestas rápidas con «/», notas internas y borradores.</li><li>Si un aviso de Meta falla, se reintenta solo.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#220--2026-10-23" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.2.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.1.0">
+            <div class="ver-meta"><span class="ver-num mono">2.1.0</span><time datetime="2026-10-22">22 oct</time></div>
+            <div class="ver-body">
+              <h4>Se usa como WhatsApp</h4>
+              <ul><li>Notas de voz, citar, emojis y arrastrar imágenes.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#210--2026-10-22" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.1.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+          <li class="ver" id="v2.0.0">
+            <div class="ver-meta"><span class="ver-num mono">2.0.0</span><time datetime="2026-10-20">20 oct</time></div>
+            <div class="ver-body">
+              <h4>El agente se conecta aparte</h4>
+              <ul><li>Vocero es el CRM y Nea, u otro agente, contesta a su lado.</li><li>Actualizar desde la 1.6 pide unos pasos a mano.</li></ul>
+              <div class="ver-foot"><a class="ver-link" href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md#200--2026-10-20" target="_blank" rel="noopener" aria-label="Detalle de la versión 2.0.0 en GitHub">Detalle ↗</a></div>
+            </div>
+          </li>
+      </ol>
+    </div>
+    <p class="antes">¿Buscas algo anterior? Está en el <a href="https://github.com/kevinrivm/vocero-crm/blob/main/CHANGELOG.md" target="_blank" rel="noopener">historial completo en GitHub ↗</a></p>
+  </section>
+
+  <section class="gracias" id="gracias">
+    <div class="wrap">
+      <h2 class="section-title">Vocero lo hacemos <span class="serif accent">entre todos.</span></h2>
+      <p class="gr-sub">Gracias a quienes regalaron su tiempo para mejorarlo.</p>
+      <h3>Aportaron código</h3>
+      <ul class="gr-grid">
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/238" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/39152022?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@Kublick</b><i>Puso al día la base técnica y la seguridad</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/230" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/63953478?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@Kireikairos</b><i>Mejoró Instagram con Meta directo</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/143" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/7620611?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@adolfoaugustor</b><i>Trajo Vocero al portugués de Brasil</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/195" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/933411?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@nicoloaiza</b><i>Creó el sector del negocio</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/244" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/26912440?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@yesid1010</b><i>Protegió los cambios en Ajustes</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/218" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/344549246?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@cloudwaysvd-ops</b><i>Abrió el envío de plantillas por API</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/171" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/99731617?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@d0zor</b><i>Cerró fallos de seguridad en la 2.5.3</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/58" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/281280091?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@dean-wya</b><i>Corrigió las horas de los mensajes</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/9" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/272147561?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@martinrfindes-cyber</b><i>Hizo la herramienta para restablecer contraseñas</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/1" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/151699201?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@MasterFede5</b><i>Ordenó los identificadores del equipo</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/nea-agent/pull/86" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/96410051?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@davidhielo91</b><i>Le puso horario a los seguimientos de Nea</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/63" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/268994285?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@david-caro-baharidev</b><i>Arregló los adjuntos y propuso los mensajes editados y borrados</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/pull/65" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/229427773?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@fondeur27-09-73</b><i>Evitó que un cliente se quedara sin aviso</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/issues/8" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/51238379?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@alit0</b><i>Ayudó a que Nea y Vocero se entendieran</i></span></a></li>
+      </ul>
+      <h3>Encontraron lo que fallaba</h3>
+      <ul class="gr-grid">
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/issues/50" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/219197926?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@Diony7004</b><i>Encontró las fallas de la agenda</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/issues/52" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/114950442?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@federicorv25</b><i>Afinó la marca y los nombres de contacto</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/issues/193" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/342484252?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@OriginAppLab</b><i>Detectó errores en el Laboratorio</i></span></a></li>
+          <li><a class="gr-card" href="https://github.com/kevinrivm/vocero-crm/issues/211" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/107210723?s=96&amp;v=4" width="48" height="48" alt="" loading="lazy"><span><b>@baranmx</b><i>Descubrió que el puntaje salía inflado</i></span></a></li>
+      </ul>
+      <p class="gr-sub">Y gracias a quienes proponen ideas, prueban versiones y ayudan a otros en la comunidad.</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="final-bg" aria-hidden="true"></div>
+    <div class="wrap-n final-inner">
+      <h2 class="final-title">El siguiente nombre <span class="serif accent-l">puede ser el tuyo.</span></h2>
+      <p class="final-sub">Reporta un error, propón una idea o manda tu código.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-light" href="https://github.com/kevinrivm/vocero-crm/issues" target="_blank" rel="noopener">Quiero colaborar <span class="arr">→</span></a>
+        <a class="btn btn-outline" href="https://www.skool.com/vibe-community-vip" target="_blank" rel="noopener">Únete a VIBE Community</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c2 8 5 14.5 7.8 14.7 2.3.2 3.7-4.1 4.7-8.2" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M16.5 11.5c.8-3 2-5.5 4-6.1" stroke="#00c6f5" stroke-width="3.4" stroke-linecap="round" fill="none"/></svg><span>vocero</span></a>
+        <p>El CRM de WhatsApp open source con un agente de IA que se pone a prueba solo.</p>
+      </div>
+      <div class="footer-col">
+        <span class="mono">PROYECTO</span>
+        <a href="/novedades/">Novedades</a>
+        <a href="https://github.com/kevinrivm/vocero-crm" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/kevinrivm/vocero-crm#readme" target="_blank" rel="noopener">README</a>
+        <a href="https://github.com/kevinrivm/vocero-crm/blob/main/INSTALL-IA.md" target="_blank" rel="noopener">Instalar con IA</a>
+        <a href="https://github.com/kevinrivm/vocero-crm/blob/main/LICENSE" target="_blank" rel="noopener">Licencia MIT</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono">COMUNIDAD</span>
+        <a href="/novedades/#gracias">Agradecimientos</a>
+        <a href="https://github.com/kevinrivm/vocero-crm/issues" target="_blank" rel="noopener">Issues abiertos</a>
+        <a href="https://github.com/kevinrivm/vocero-crm/pulls" target="_blank" rel="noopener">Pull requests</a>
+        <a href="https://www.skool.com/vibe-community-vip" target="_blank" rel="noopener">VIBE Community ↗</a>
+        <a href="https://youtu.be/8xjQd-lve8M" target="_blank" rel="noopener">El video ↗</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono">VOCERO CLOUD</span>
+        <a href="https://alta.vocerocrm.com">Entrar</a>
+        <a href="https://app.vocerocrm.com/privacy">Aviso de privacidad</a>
+        <a href="https://app.vocerocrm.com/terms">Condiciones del servicio</a>
+        <a href="https://app.vocerocrm.com/data-deletion">Eliminación de datos</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono">CREADOR</span>
+        <a href="https://github.com/kevinrivm" target="_blank" rel="noopener">Kevin Belier</a>
+        <a href="https://aishia.cloud" target="_blank" rel="noopener">AISHIA ↗</a>
+      </div>
+    </div>
+    <div class="wrap footer-base mono">
+      <span>© 2026 VOCERO · LICENCIA MIT</span>
+      <span>UNA INSTANCIA = UN NEGOCIO</span>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=2" defer></script>
+</body>
+</html>

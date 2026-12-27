@@ -1347,6 +1347,10 @@ code.mono { font-size: 0.85em; background: var(--blue-wash); color: var(--blue-d
    RESPONSIVE
    ============================================================ */
 @media (max-width: 1080px) {
+  .nav-inner { gap: 20px; }
+  .nav-links { gap: 20px; }
+  .nav-links a, .nav-actions .btn { white-space: nowrap; }
+  .nav-actions .gh-pill { display: none; }
   .app-body { grid-template-columns: 150px 230px 1fr; }
   .app-contact { display: none; }
   .flag-cards { grid-template-columns: repeat(2, 1fr); }
